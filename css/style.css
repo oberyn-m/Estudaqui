@@ -654,6 +654,15 @@ body.mobile-nav-active #mobile-nav-toggle {
   transform: translate3d(0, 0, 0);
 }
 
+#portfolio .col-md-3 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#portfolio .col-md-3 .btn {
+  margin-top: 10px;
+}
+
 /* Seção Testemunha
 --------------------------------*/
 #testimonials {
