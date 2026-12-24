@@ -1,0 +1,100 @@
+/*--------------------------------------------------------------
+# Responsividade
+--------------------------------------------------------------*/
+
+/* A logo tinha margem dupla e passava da largura da tela */
+#hero img.hero-logo {
+  margin: 0;
+  max-width: 100%;
+}
+
+#services .service-title {
+  color: #111;
+}
+
+#testimonials .profile .pic {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+}
+
+/* Cards alinhados em linhas, mesmo com alturas diferentes */
+.catalog-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.catalog-grid:before,
+.catalog-grid:after {
+  display: none;
+}
+
+.catalog-card {
+  margin-bottom: 30px;
+}
+
+#portfolio .catalog-card .portfolio-item {
+  margin-bottom: 15px;
+}
+
+/* Em telas menores ou de toque não há "passar o mouse":
+   a descrição fica sempre visível abaixo da imagem */
+@media (max-width: 991px), (hover: none) {
+  .catalog-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: center;
+  }
+
+  .catalog-card .btn {
+    margin: 0 3px;
+  }
+
+  #portfolio .portfolio-item {
+    display: block;
+    height: auto;
+    padding-top: 190px;
+    background-size: auto 170px;
+    background-position: center top;
+  }
+
+  #portfolio .portfolio-item .details,
+  #portfolio .portfolio-item:hover .details {
+    display: block;
+    height: auto;
+    opacity: 1;
+  }
+
+  #portfolio .portfolio-item .details h4,
+  #portfolio .portfolio-item .details span {
+    transform: none;
+  }
+
+  #portfolio .portfolio-item .details h4 {
+    margin-bottom: 10px;
+  }
+
+  #hero,
+  #services {
+    background-attachment: scroll;
+  }
+}
+
+@media (max-width: 767px) {
+  #about,
+  #services,
+  #portfolio,
+  #testimonials,
+  #team,
+  #contact {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  #testimonials .quote {
+    padding: 30px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+}
